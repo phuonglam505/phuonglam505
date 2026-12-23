@@ -14,6 +14,7 @@
 
 ---
 
+<a id="trung-bay-giao-dien"></a>
 ## Trưng bày giao diện
 
 <table>
@@ -61,6 +62,7 @@
 
 ---
 
+<a id="trung-tam-tai-nhanh"></a>
 ## Trung tâm tải nhanh
 
 Toàn bộ các phần mềm đều **miễn phí & mã nguồn mở**, có sẵn tệp chạy/bộ cài trong mục **Releases**:
@@ -76,6 +78,7 @@ Toàn bộ các phần mềm đều **miễn phí & mã nguồn mở**, có sẵ
 
 ---
 
+<a id="phan-nhom-theo-nhu-cau"></a>
 ## Phân nhóm theo nhu cầu
 
 <details open>
@@ -107,6 +110,7 @@ Toàn bộ các phần mềm đều **miễn phí & mã nguồn mở**, có sẵ
 
 ---
 
+<a id="lien-he--dong-gop"></a>
 ## Liên hệ &amp; Góp ý
 
 - **Tác giả:** `lamhp`
