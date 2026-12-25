@@ -24,17 +24,6 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/phuonglam505/excel-doctor">
-        <img src="https://raw.githubusercontent.com/phuonglam505/excel-doctor/main/docs/images/showcase-dashboard.png" alt="Excel Doctor" width="100%" />
-      </a>
-      <br/><br/>
-      <strong><a href="https://github.com/phuonglam505/excel-doctor">Excel Doctor</a></strong> &nbsp;<code>v5.0.0</code><br/>
-      Phần mềm sửa lỗi file Excel bị nặng (<code>.xlsx</code> / <code>.xlsm</code>), nén ảnh đa luồng, dọn rác OOXML (Ghost cells, Phantom Objects, Styles rác, #REF!) và bộ 6 tiện ích Excel toàn diện (Tách/Gộp Sheet, Trích xuất Media/OLE, Hiện Sheet ẩn <code>veryHidden</code>, Công thức → Values, Xóa Hyperlinks) — hỗ trợ 8 ngôn ngữ, có bản <strong>Rust + Slint (18 MB, Win 10/11)</strong> và bản <strong>.NET WPF (Win 7–11)</strong>.<br/><br/>
-      <a href="https://github.com/phuonglam505/excel-doctor/releases/latest"><strong>Tải phiên bản mới nhất →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/phuonglam505/AmLichVietNam">
         <img src="https://raw.githubusercontent.com/phuonglam505/AmLichVietNam/main/Store-Assets/Screenshots/01-Full-Calendar-VanNien.png" alt="Âm Lịch Việt Nam" width="100%" />
       </a>
@@ -42,6 +31,17 @@
       <strong><a href="https://github.com/phuonglam505/AmLichVietNam">Âm Lịch Việt Nam</a></strong> &nbsp;<code>v2.4.1</code><br/>
       Lịch bloc Âm – Dương Việt Nam đặt trên màn hình Desktop cho Windows 10/11 &amp; Ubuntu — tính thiên văn chuẩn UTC+7, thời tiết 5 ngày, nhắc việc và hiệu ứng lễ hội.<br/><br/>
       <a href="https://github.com/phuonglam505/AmLichVietNam/releases/latest"><strong>Tải phiên bản mới nhất →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/phuonglam505/excel-doctor">
+        <img src="https://raw.githubusercontent.com/phuonglam505/excel-doctor/main/docs/images/showcase-dashboard.png" alt="Excel Doctor" width="100%" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://github.com/phuonglam505/excel-doctor">Excel Doctor</a></strong> &nbsp;<code>v5.0.0</code><br/>
+      Sửa lỗi file Excel bị nặng (<code>.xlsx</code> / <code>.xlsm</code>), nén ảnh đa luồng, dọn rác OOXML &amp; bộ 6 tiện ích Excel toàn diện — 8 ngôn ngữ, có bản <strong>Rust (18 MB)</strong> và <strong>.NET (Win 7–11)</strong>.<br/><br/>
+      <a href="https://github.com/phuonglam505/excel-doctor/releases/latest"><strong>Tải phiên bản mới nhất →</strong></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/phuonglam505/vn-file-renamer">
