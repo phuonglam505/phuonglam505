@@ -23,6 +23,17 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/phuonglam505/excel-doctor">
+        <img src="https://raw.githubusercontent.com/phuonglam505/excel-doctor/main/docs/images/showcase-dashboard.png" alt="Excel Doctor" width="100%" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://github.com/phuonglam505/excel-doctor">Excel Doctor</a></strong> &nbsp;<code>v5.0.0</code><br/>
+      Phần mềm sửa lỗi file Excel bị nặng (<code>.xlsx</code> / <code>.xlsm</code>), nén ảnh đa luồng, dọn rác OOXML (Ghost cells, Phantom Objects, Styles rác, #REF!) và bộ 6 tiện ích Excel toàn diện (Tách/Gộp Sheet, Trích xuất Media/OLE, Hiện Sheet ẩn <code>veryHidden</code>, Công thức → Values, Xóa Hyperlinks) — hỗ trợ 8 ngôn ngữ, có bản <strong>Rust + Slint (18 MB, Win 10/11)</strong> và bản <strong>.NET WPF (Win 7–11)</strong>.<br/><br/>
+      <a href="https://github.com/phuonglam505/excel-doctor/releases/latest"><strong>Tải phiên bản mới nhất →</strong></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/phuonglam505/AmLichVietNam">
         <img src="https://raw.githubusercontent.com/phuonglam505/AmLichVietNam/main/Store-Assets/Screenshots/01-Full-Calendar-VanNien.png" alt="Âm Lịch Việt Nam" width="100%" />
@@ -52,6 +63,7 @@
 
 | Dự án | Mô tả | Nền tảng &amp; Công nghệ | Tải về |
 | :--- | :--- | :--- | :---: |
+| **[Excel Doctor](https://github.com/phuonglam505/excel-doctor)** | Chẩn đoán &amp; sửa lỗi file Excel bị nặng (nén ảnh đa luồng, xóa Phantom Objects, cắt Ghost cells, dọn Styles rác) + 6 tiện ích Excel toàn diện &amp; 8 ngôn ngữ. | `Rust + Slint` / `C# .NET` · Win 7–11 | [v5.0.0](https://github.com/phuonglam505/excel-doctor/releases/latest) |
 | **[VN File Renamer](https://github.com/phuonglam505/vn-file-renamer)** | Đổi tên tệp và thư mục hàng loạt: bỏ dấu tiếng Việt, xóa kí tự đặc biệt, hoa/thường, rút gọn tên, tự xử lý trùng tên &amp; hoàn tác (Undo). | `C++ Win32` · Win 7 / Server 2008 / Win 11 | [v1.0.0](https://github.com/phuonglam505/vn-file-renamer/releases/latest) |
 | **[VietType](https://github.com/phuonglam505/VietType)** | Bộ gõ tiếng Việt mã nguồn mở lõi Rust — hỗ trợ Telex, VNI, gõ tắt, kiểm tra chính tả và chuyển mã Clipboard. | `Rust` · Windows 10/11 | [Releases](https://github.com/phuonglam505/VietType/releases) |
 | **[Tiện ích Word &amp; Excel](https://github.com/phuonglam505/TienichWordvaExcell)** | Bộ tiện ích (Add-in) tiếng Việt miễn phí hỗ trợ soạn thảo và xử lý dữ liệu nhanh cho Microsoft Word &amp; Excel bản Desktop. | `Office Add-in` · Windows | [v202611.05](https://github.com/phuonglam505/TienichWordvaExcell/releases/latest) |
